@@ -3,7 +3,7 @@
 
 int main() {
     int x = 10, y = 5;
-    printf("=== Calculatrice basique ===\n\n");
+    printf("=== Ma Calculatrice ===\n\n");
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
     printf("Soustraction : %d - %d = %d\n", x, y, soustraction(x, y));
     printf("Multiplication : %d * %d = %d\n", x, y, multiplication(x, y));
